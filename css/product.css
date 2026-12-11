@@ -141,6 +141,30 @@
 .calc li { font-size: 13px; line-height: 1.8; color: var(--muted); }
 .calc li + li { margin-top: 6px; }
 
+/* 외국인 계좌 개설 (2026-12-11) — 그 나라 법이 정한 본인 확인 + 회사별 공식 안내 카드 */
+.blk .op-h { margin: 36px 0 16px; font-size: 19px; font-weight: 700; letter-spacing: -.01em; }
+.op { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; }
+.op + .op { margin-top: 14px; }
+.op-k { font-size: 12px; font-weight: 700; color: var(--wine); }
+.op h4 { margin: 4px 0 0; font-size: 20px; font-weight: var(--w-head); letter-spacing: -.02em; }
+.op-ent { font-size: 13px; line-height: 1.6; color: var(--muted); margin-top: 4px; }
+.op-dl { margin: 16px 0 0; border-top: 1px solid var(--line); }
+.op-dl > div { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 6px 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.op-dl dt { font-size: 14px; font-weight: 700; line-height: 1.6; color: var(--ink); }
+.op-dl dd { margin: 0; font-size: 15px; line-height: 1.75; color: var(--body); }
+.op-st { display: inline-block; margin-right: 6px; padding: 0 10px; border-radius: var(--pill); font-size: 12px; font-weight: 700; line-height: 22px; white-space: nowrap; }
+.op-yes { background: var(--wine-tint); color: var(--wine); }
+.op-cond { background: var(--paper); color: var(--ink); }
+.op-no { background: var(--paper); color: var(--muted); }
+.op-none { color: var(--muted); box-shadow: inset 0 0 0 1px var(--line-strong); }
+.blk .op-src { margin: 10px 0 0; font-size: 13px; line-height: 1.7; color: var(--muted); }
+.op-src a { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; font-size: 14px; font-weight: 700; color: var(--link); text-decoration: none; }
+.op-note { margin-top: 20px; background: var(--wine-tint); border-radius: var(--radius-sm); padding: 18px 22px; }
+.op-note ul { margin: 0; padding-left: 18px; }
+.op-note li { font-size: 14px; line-height: 1.8; color: var(--body); }
+.op-note li + li { margin-top: 4px; }
+.blk .op-note p { font-size: 13px; line-height: 1.7; color: var(--muted); margin: 10px 0 0; }
+
 @media (max-width: 900px) {
   .ph-in { padding-top: 20px; padding-bottom: 40px; }
   .ph-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 20px; }
@@ -160,6 +184,8 @@
   .firm-rk { font-size: 48px; }
   .firm-id h3 { font-size: 21px; }
   .firm-cols { grid-template-columns: minmax(0, 1fr); }
+  .op { padding: 20px 18px; }
+  .op-dl > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
 }
 /* 손가락으로 누르는 기기·작은 화면 — 경로·옆 링크도 누르기 쉬운 높이로 */
 @media (pointer: coarse), (max-width: 900px) {
@@ -175,6 +201,7 @@
   .steps, .pn-in { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pn a + a { text-align: right; }
   .risk li { grid-template-columns: 150px minmax(0, 1fr); gap: 6px 20px; }
+  .op-dl > div { grid-template-columns: 150px minmax(0, 1fr); gap: 6px 20px; }
 }
 @media (min-width: 720px) and (max-width: 900px) {
   .kpi { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
