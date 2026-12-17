@@ -74,7 +74,8 @@
 @media (max-width: 900px) {
   .bd-sec { padding-top: 40px; }
   .bd-plans { grid-template-columns: minmax(0, 1fr); }
-  .bt-lg { padding: 22px; }
+  /* overflow: clip — hidden 과 달리 비율 상자가 내용만큼 늘어난다. 상품 종류·수상 알약이 두 줄이 되면 16:10보다 커지고, 들어맞는 글은 비율 그대로 (2026-12-17) */
+  .bt-lg { overflow: clip; padding: 22px; }
   .bt-lg .bt-logo { width: 128px; height: 54px; }
   .bp-award { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 20px; }
 }
