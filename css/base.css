@@ -44,7 +44,7 @@ a:hover { color: var(--wine); }
 
 /* 글꼴 불러오는 동안 (2026-10-26 사용자 제안 — 글꼴이 바뀌며 글줄이 밀리는 화면을 보여 주지 않음).
    머리의 스크립트(build.py FONT_WAIT_JS)가 html 에 다는 표시로만 움직인다 — fonts-wait: 본문을 감춤(visibility 라 배치는 남아
-   글꼴을 받는다) · fonts-slow(0.15초 뒤에도 안 끝남): 로딩 화면 · fonts-in: 걷은 뒤 본문이 옅게 나타남. 스크립트가 없으면 바로 보인다.
+   글꼴을 받는다) · fonts-slow(페이지 해석 뒤 0.15초가 지나도 안 끝남): 로딩 화면 · fonts-in: 걷은 뒤 본문이 옅게 나타남. 스크립트가 없으면 바로 보인다.
    로딩 화면 글자는 시스템 글꼴(받을 것 없이 바로 보임) */
 .ld { display: none; }
 html.fonts-wait { overflow: hidden; }
